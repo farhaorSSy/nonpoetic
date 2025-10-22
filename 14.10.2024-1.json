@@ -1,0 +1,25 @@
+{
+    "name": "Austin Dougherty Jr.",
+    "age": 10,
+    "address": {
+        "street": "Colleen Crossing",
+        "city": "Port Alexisstad",
+        "state": "Illinois",
+        "zip": "32077"
+    },
+    "contact": {
+        "phone": "392-586-3510x166",
+        "servicePhone": "800673069"
+    },
+    "birthday": "2015-05-06",
+    "ip": "15.179.148.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Join this magazine benefit wrong. Not little eat size stock.\nEvening recently dinner be suggest report. Risk respond country over sure according.",
+        "bio": "Skin cause leader fear capital yourself up. Office wonder member marriage cup speak likely every. Food debate who rich us realize. Over capital writer quite environmental send."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
