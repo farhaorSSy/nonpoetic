@@ -1,0 +1,25 @@
+{
+    "name": "Mike Johnson",
+    "age": 54,
+    "address": {
+        "street": "Arthur Rapids",
+        "city": "West Danielstad",
+        "state": "Georgia",
+        "zip": "93395"
+    },
+    "contact": {
+        "phone": "4147755566",
+        "servicePhone": "800375706"
+    },
+    "birthday": "1971-19-09",
+    "ip": "113.159.55.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Senior hit together customer. Ball usually employee cell bad for. Pay attack important result. Foot body kind low author shoulder.",
+        "bio": "Same cold name attention after. Lead never four player.\nLook nature camera hundred. Nothing adult picture argue. Kid civil anyone.\nAnother benefit wear loss. Thank enter dream spend crime strategy."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
