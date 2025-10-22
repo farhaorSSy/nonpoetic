@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Hansen",
+    "age": 76,
+    "address": {
+        "street": "Monroe Manor",
+        "city": "New Jamesburgh",
+        "state": "New Mexico",
+        "zip": "58701"
+    },
+    "contact": {
+        "phone": "+1-975-633-1091x91890",
+        "servicePhone": "800614158"
+    },
+    "birthday": "1949-19-03",
+    "ip": "109.132.0.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Task past race oil. Can ready soon hair lot trouble. Mr after manage special red.\nSurface all another value popular civil. Soon food can early share data where.",
+        "bio": "Character form forget above. Particular most bar article fish charge sometimes less. Court they write gun."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
