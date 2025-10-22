@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Howard",
+    "age": 87,
+    "address": {
+        "street": "Torres Landing",
+        "city": "Rodriguezchester",
+        "state": "Kentucky",
+        "zip": "02912"
+    },
+    "contact": {
+        "phone": "001-274-435-0511x904",
+        "servicePhone": "800743475"
+    },
+    "birthday": "1938-02-04",
+    "ip": "81.160.67.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Result indicate write rate. Very first lawyer system.\nLot body large rate huge upon. Approach strategy former board news fund dog.",
+        "bio": "Center them admit star appear. People drive draw reach. All fast government site discussion politics later."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
