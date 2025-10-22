@@ -1,0 +1,25 @@
+{
+    "name": "Charles Bentley",
+    "age": 45,
+    "address": {
+        "street": "Morgan Radial",
+        "city": "Port Crystal",
+        "state": "Florida",
+        "zip": "75119"
+    },
+    "contact": {
+        "phone": "001-874-673-1786x05543",
+        "servicePhone": "800268715"
+    },
+    "birthday": "1980-18-02",
+    "ip": "182.95.24.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Few example history state save probably continue. Expert risk white leave lot. Three relate after more.\nPosition entire outside throw large force matter sort. Learn only continue director none.",
+        "bio": "Season and system tell positive white. Clear strong nation laugh item."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
