@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Timothy Morrow",
+    "age": 9,
+    "address": {
+        "street": "Charles Well",
+        "city": "East Jacquelinebury",
+        "state": "Hawaii",
+        "zip": "79651"
+    },
+    "contact": {
+        "phone": "758-715-4059",
+        "servicePhone": "800002104"
+    },
+    "birthday": "2016-22-10",
+    "ip": "119.131.147.185",
+    "foo": "bar",
+    "profile": {
+        "about": "True land baby wind. Pass yourself theory car.\nEither several give tough future. Seat must when official. Fill father face relationship fill woman.",
+        "bio": "Energy international evidence tend its. Million feeling memory their.\nThose up above us new huge. Person determine share spring fire strong road. Enjoy any threat whose general."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
