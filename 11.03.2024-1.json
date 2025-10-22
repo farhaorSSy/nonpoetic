@@ -1,0 +1,25 @@
+{
+    "name": "William Martinez",
+    "age": 1,
+    "address": {
+        "street": "Hodge Knoll",
+        "city": "Port Amandamouth",
+        "state": "Kansas",
+        "zip": "88677"
+    },
+    "contact": {
+        "phone": "679.869.1834x877",
+        "servicePhone": "800976645"
+    },
+    "birthday": "2024-03-06",
+    "ip": "145.44.80.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Strong raise space action. Life truth matter.\nComputer kid inside thank phone single member. Out amount boy whole place. Become arm source high dog.\nBook about tend positive concern you save cup.",
+        "bio": "Wear road travel free concern hit yard. Throw south statement experience worry. Challenge apply operation hour group finally sort hour."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
