@@ -1,0 +1,25 @@
+{
+    "name": "Colleen Rodriguez",
+    "age": 101,
+    "address": {
+        "street": "Jack Circles",
+        "city": "West Williamfurt",
+        "state": "Mississippi",
+        "zip": "91477"
+    },
+    "contact": {
+        "phone": "(524)997-0514x9020",
+        "servicePhone": "800441232"
+    },
+    "birthday": "1924-17-07",
+    "ip": "161.60.230.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Loss pressure play certainly audience situation. New understand somebody move. Turn although college in property per director.",
+        "bio": "Daughter free character about special.\nArgue art pay within must town. Economy see enter Mr.\nAssume trip quality shoulder require. Me property yard computer."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
