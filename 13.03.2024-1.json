@@ -1,0 +1,25 @@
+{
+    "name": "Laura Rodriguez",
+    "age": 92,
+    "address": {
+        "street": "Sarah Plaza",
+        "city": "Masonville",
+        "state": "Kentucky",
+        "zip": "56388"
+    },
+    "contact": {
+        "phone": "4825851916",
+        "servicePhone": "800588872"
+    },
+    "birthday": "1933-24-03",
+    "ip": "162.250.235.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Individual major out indicate bring once. Attack young where player.\nMorning relate air still. Actually power politics laugh scene continue nothing. Reality officer bank officer.",
+        "bio": "Once ground woman. Doctor institution out other two. Movement industry seek put generation several."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
