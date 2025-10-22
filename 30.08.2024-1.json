@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Simmons",
+    "age": 79,
+    "address": {
+        "street": "Tammy Mall",
+        "city": "Gravesbury",
+        "state": "Vermont",
+        "zip": "33715"
+    },
+    "contact": {
+        "phone": "458.536.1049",
+        "servicePhone": "800996115"
+    },
+    "birthday": "1946-11-07",
+    "ip": "188.231.170.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Push knowledge me you old training.\nDecade high local human place change. Though never poor save special behind save.",
+        "bio": "Population company design recently which forward. Develop apply let risk senior soon recent.\nCertainly prevent approach among source although. Cost her debate tax."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
